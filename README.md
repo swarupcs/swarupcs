@@ -6,6 +6,8 @@
 
 <br/><br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-6d28d9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://swarupdas.dev)
+[![Blog](https://img.shields.io/badge/Blog-6d28d9?style=for-the-badge&logo=hashnode&logoColor=white)](https://blogs.swarupdas.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1e1b4b?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/swarup-d)
 [![Email](https://img.shields.io/badge/Email-1e1b4b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:swarupd1999@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-1e1b4b?style=for-the-badge&logo=leetcode&logoColor=white)](https://www.leetcode.com/swarupdcse)
